@@ -1,0 +1,45 @@
+.bg-section {
+    background-image: url(../../rasm/BG.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding-top: 178px;
+    padding-bottom: 336px;
+}
+
+.bg-list {
+    width: 440px;
+
+}
+
+.bg-title {
+    font-family: 'lato';
+    font-weight: 700;
+    font-size: 65px;
+    line-height: 100%;
+    color: #01996D;
+    padding-bottom: 30px;
+}
+
+.bg-text {
+    font-family: 'Lato';
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 145%;
+    color: #484848;
+    padding-bottom: 18px;
+}
+
+.bg-btn {
+    width: 227px;
+    height: 65px;
+    border: 1px solid #01996D;
+    background-color: #01996D;
+    border-radius: 4px;
+    border: none;
+    font-family: 'Lato';
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 25px;
+    text-align: center;
+    color: white;
+}

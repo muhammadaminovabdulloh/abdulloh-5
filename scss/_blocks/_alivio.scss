@@ -1,0 +1,58 @@
+.alivio {
+    padding-top: 17px;
+    padding-bottom: 17px;
+}
+
+.container-alivio {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.alivio-list {
+    width: 557px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.alivio-a {
+    font-family: 'lato';
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 100%;
+    text-decoration: none;
+    color: #292929;
+}
+
+.alivio-in-list {
+    width: 277px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.alivio-in-a {
+    font-family: 'lato';
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 100%;
+    text-decoration: none;
+    color: #000000;
+}
+
+.alivio-btn {
+    width: 183px;
+    height: 51px;
+    color: white;
+    font-family: 'Lato';
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 25px;
+    text-align: center;
+    background-color: #01996D;
+    border: 1px solid #01996D;
+    border: none;
+    border-radius: 1px;
+
+}
